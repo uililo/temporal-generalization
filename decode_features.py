@@ -107,8 +107,8 @@ for spk in tqdm(spk_list):
         X.extend(features)
         y.extend(labels)
         phone_positions.extend(phone_pos)
-X= np.array(X)
-X= np.swapaxes(X, 1, 2)
+X = np.array(X)
+X = np.swapaxes(X, 1, 2)
 
 ph_pos_count = Counter(list(zip(y,phone_positions)))
 
