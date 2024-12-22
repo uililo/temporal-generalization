@@ -1,7 +1,10 @@
 *wav
 *npy
 __pycache__
+development/*
+features/*
+gwilliams_fig_data/*
+audio-models/*
 .ipynb_checkpoints/*
-linear_regression_results/*
-preprocessed_features_full/*
+scores/*
 plots/*
